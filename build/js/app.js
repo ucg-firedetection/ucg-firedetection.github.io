@@ -77,7 +77,7 @@ const secciones = {
         <div class="linea-separador"></div>
         <p class="subtitulo">Conclusiones:</p>
         <p>La metodología propuesta es rápida, operativa y de bajo coste, basada en imágenes gratuitas de Sentinel-2 y una única toma posincendio. El IOR se consolida como el mejor predictor de severidad del suelo, al superar en exactitud y robustez a índices clásicos como NBR o NDWI. El uso combinado de bandas NIR, SWIR y azul mejora la precisión de los mapas y reduce los errores derivados de la atmósfera. Los mapas generados son de gran utilidad para gestores forestales, al facilitar la planificación de tareas de restauración y la evaluación de riesgos de erosión posincendio (Figura 2). Se recomienda que en futuros trabajos se incluyan mediciones radiométricas de vegetación sana dentro de áreas quemadas, con el fin de obtener un contexto pre-incendio y mejorar el análisis de cambios. Las misiones de observación de próxima generación, como Copernicus LSTM, permitirán integrar información térmica de alta resolución en estas evaluaciones, ampliando las capacidades de análisis.</p>
-        <img src="./build/img/severidad4.PNG" alt="Mapa severidad" class="img-alto60">
+        <img src="./build/img/severidad4.png" alt="Mapa severidad" class="img-alto60">
         <p class="ref_img">Figura 2. Ejemplo de mapa severidad en el suelo obtenido mediante los umbrales óptimos del índice espectral IOR centrado en el incendio forestal de San Millao (fecha de campo: 10/09/2020).</p>
         `,
         seccion5: `
@@ -116,7 +116,7 @@ const secciones = {
         <div class="linea-separador"></div>
         <p class="subtitulo">Conclusiones:</p>
         <p>La combinación de LiDAR y Sentinel-2 ofrece los mejores resultados para modelar la estructura posincendio de matorrales de tojo. Los datos Sentinel-2 aportaron sensibilidad espectral y frecuencia temporal, mientras que el LiDAR caracterizó con precisión la estructura vertical<span class="sup">12</span>. Los modelos calculados (Figura 1) permiten estimar con fiabilidad variables clave como la biomasa aérea total, la biomasa viva y muerta, la biomasa fina y la cobertura arbustiva. La metodología tiene gran valor para la gestión posincendio, ya que identifica cargas de combustible y facilita la planificación de medidas de restauración y prevención. Los resultados contribuyen al análisis del papel de los matorrales como reservorios de carbono, sin embargo, se recomienda validar estos modelos en otras comunidades vegetales y diferentes etapas de sucesión posincendio para ampliar su aplicabilidad.</p>
-        <img src="./build/img/biomasa2.PNG" alt="Valores observados y previstos" class="img-alto100">
+        <img src="./build/img/biomasa2.png" alt="Valores observados y previstos" class="img-alto100">
         <p class="ref_img">Figura 1. Valores observados y previstos de las variables objeto de estudio utilizando métricas LiDAR y Sentinel-2. La línea roja corresponde a la línea diagonal y la línea azul a la línea de tendencia.</p>
     `,
     seccion6: `
@@ -201,3 +201,4 @@ function mostrarSeccion(seccion) {
     });
 
 })();
+
