@@ -137,14 +137,14 @@ const secciones = {
             <img src="./build/img/contaminacion1.gif" alt="Mapa severidad">
             <img src="./build/img/contaminacion3.gif" alt="Mapa severidad">
         </div>
-        <p class="ref_img">Figura 1. Incendio de Montanejos (Comunidad Valenciana, España), ocurrido entre el 23 y el 31 de marzo, que afectó a 4.600 hectáreas. A la izquierda, GIF de la evolución del incendio en falso color infrarrojo utilizando imágenes Sentinel-2. A la derecha, GIF de la evolución del incendio a partir de la variable monóxido de carbono (CO, mol/m<sup>2</sup>) y utilizando los datos TROPOMI (Sentinel-5p).</p>
+        <p class="ref_img">Figura 1. Incendio de Montanejos (Comunidad Valenciana, España), ocurrido entre el 23 y el 31 de marzo, que afectó a 4.600 hectáreas. A la izquierda, GIF de la evolución del incendio en falso color infrarrojo utilizando imágenes Sentinel-2. A la derecha, GIF de la evolución del incendio a partir de la variable monóxido de carbono (CO, mol/m²) y utilizando los datos TROPOMI (Sentinel-5p).</p>
         <p>La integración de los satélites Sentinel-2 y Sentinel-5P permite estudiar de manera conjunta los efectos atmosféricos y la pérdida de biomasa tras un incendio, proporcionando una visión completa del impacto ambiental y facilitando la toma de decisiones en materia de gestión del riesgo, salud pública y conservación del medio ambiente.</p>
     `,
     seccion7: `
         <h2>Geoportal</h2>
         <div class="linea-separador"></div>
         <div class="linea-separador"></div>
-        <p>En esta sección se presenta el Geoportal diseñado por la UCG dentro del proyecot UCG-Fire-Detection, financiado por la Beca Leonardo BBVA. En el siguiente enlace, los usuarios a partir de la definición de un polígono propio, encontraran acceso a mapas de áreas quemadas, severidad del fuego, severidad del fuego en el suelo y los valores máximos de monóxido de carbono generados tras la ocurrencia de un incendio. Además, podrán consultar las estadísticas de área quemada en función del grado de severidad (en hectáreas; 1 Ha = 10000 m2) y descargar el mapa final de severidad en formato “tiff”.</p>
+        <p>En esta sección se presenta el Geoportal diseñado por la UCG dentro del proyecot UCG-Fire-Detection, financiado por la Beca Leonardo BBVA. En el siguiente enlace, los usuarios a partir de la definición de un polígono propio, encontraran acceso a mapas de áreas quemadas, severidad del fuego, severidad del fuego en el suelo y los valores máximos de monóxido de carbono generados tras la ocurrencia de un incendio. Además, podrán consultar las estadísticas de área quemada en función del grado de severidad (en hectáreas; 1 Ha = 10000 m²) y descargar el mapa final de severidad en formato “tiff”.</p>
         <section class="ficha-producto--apps">
             <a href="https://valensatproject.users.earthengine.app/view/geoportal" target="_blank" class="geoportal_boton">
                 <div class="geoportal_boton--txt">Accede al geoportal</div>
@@ -199,4 +199,5 @@ function mostrarSeccion(seccion) {
         behavior: "smooth"
     });
     });
+
 })();
