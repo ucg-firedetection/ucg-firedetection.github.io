@@ -78,7 +78,7 @@ const secciones = {
         <p class="ref_img">Figura 1. Mediciones de ASD de laboratorio convolucionadas a la configuración de bandas espectrales de Sentinel-2 utilizando la función de respuesta espectral de Sentinel-2.</p>
         <p><span class="bold">- Índices espectrales y clasificación de severidad:</span> Tras la aplicación del filtro de convolución de Sentinel-2, se generó una lista de índices espectrales relevantes en estudios de incendios y suelos. Entre ellos destacan aquellos que integran NIR y SWIR, pero también se comprobó la importancia de la banda azul para reducir interferencias atmosféricas y detectar cambios en clorofila (ver Ecuación 1).</p>
         <img src="./build/img/severidad2.PNG" alt="Ecuación IOR" class="img-alto10">
-        <p>La selección de los índices más eficaces se realizó mediante el Índice de Separabilidad Ponderado (SIw), reteniendo únicamente los que mostraron SIw ≥ 1. De todos ellos, el Iron Oxide Ratio (IOR)12 fue el más robusto (Ver Tabla 1).</p>
+        <p>La selección de los índices más eficaces se realizó mediante el Índice de Separabilidad Ponderado (SIw), reteniendo únicamente los que mostraron SIw ≥ 1. De todos ellos, el Iron Oxide Ratio (IOR)<span class="sup">12</span> fue el más robusto (Ver Tabla 1).</p>
         <p class="ref_tabla">Tabla 1. Comparación de índices espectrales para severidad del suelo.</p>
         <img src="./build/img/severidad3.PNG" alt="Índices espectrales" class="img-alto30">
         <p>En términos de sensibilidad y especificidad, el IOR alcanzó: 0.81 en baja severidad, 0.72 en severidad moderada (la clase más difícil de discriminar) y 0.77 en alta severidad.</p>
@@ -211,4 +211,5 @@ function mostrarSeccion(seccion) {
         behavior: "smooth"
     });
     });
+
 })();
